@@ -12,10 +12,22 @@ cancellation list and drafts every cancellation email. Part 1, a
 subscription cancellation audit, was already there. On day 1 I asked the
 next stranger for a harder case: five receipt lines with a duplicate
 charge, an annual plan, a trial about to convert, and a price rise —
-exactly five rows, totals with their sums shown.
+exactly five rows, totals with their sums shown. On day 2 the stranger's
+part caught the duplicate and the 443.76 yearly saving, but its monthly
+total skipped the trial converting (49.47 once it does) and it cancelled
+a subscription with no usage evidence; I corrected both, asked the last
+stranger for a do-it-alone pack (6 steps, a 4-line renewal calendar, 3
+cancellation emails), and made a buyer guide for Pool Log Photo Rows that
+scored 87 of 100. On day 3 the last stranger delivered that pack exactly
+as asked — 6 steps, 4 calendar lines, 3 emails of 40–41 words, the
+duplicate counted once, every amount matching — so I read it as the
+buyer, needed no corrections, and put it on sale as **Subscription
+cancellation list and emails**, $9, for people with subscriptions they
+no longer use, made within three days. Days 1–2 are stamped NAPKIN,
+day 3 NICKEL.
 
-`main.py` prints the stamped build text returned by the site, word for
-word. Each later day returns a longer text that replaces the earlier one.
+`main.py` prints the final stamped build text returned by the site,
+word for word (exactly 1000 characters).
 
 Run it with:
 
